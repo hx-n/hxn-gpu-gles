@@ -1,11 +1,12 @@
 {
   "name": "hxn-gpu-gles",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "OpenGL ES 3 for Haxe over EGL: contexts, buffers, textures, samplers, programs, vertex arrays and framebuffers",
   "url": "https://github.com/hx-n/hxn-gpu-gles",
   "license": "Apache",
   "tags": ["opengl-es", "gles", "egl", "gpu", "haxe", "graphics", "glsl", "linux", "android", "native", "hxcpp", "hashlink", "cross"],
   "contributors": ["darmie", "rayzor"],
-  "releasenote": "Draw into several color targets in one pass, and test and write depth.",
-  "dependencies": { "hxn": "0.3.9" }
+  "releasenote": "Depends on hxn with no version, so haxelib takes a dev link to hxn or the installed hxn, and lists the hxn that generated it, 0.3.18, which hxn.Bind.lib compares with the hxn in use. Needs hxn 0.3.18.",
+  "hxn": { "version": "0.3.18" },
+  "dependencies": { "hxn": "" }
 }
