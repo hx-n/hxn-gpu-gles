@@ -27,7 +27,6 @@ When redistributing binaries, retain the applicable notices and license texts.
 | futures-task 0.3.34 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/futures-task-0.3.34/LICENSE-APACHE), [LICENSE-MIT](licenses/futures-task-0.3.34/LICENSE-MIT) |
 | futures-util 0.3.34 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/futures-util-0.3.34/LICENSE-APACHE), [LICENSE-MIT](licenses/futures-util-0.3.34/LICENSE-MIT) |
 | glow 0.18.0 | MIT OR Apache-2.0 OR Zlib | [LICENSE-APACHE](licenses/glow-0.18.0/LICENSE-APACHE), [LICENSE-ZLIB](licenses/glow-0.18.0/LICENSE-ZLIB), [LICENSE-MIT](licenses/glow-0.18.0/LICENSE-MIT) |
-| hl_abi 0.1.0 | MIT | [LICENSE-MIT](licenses/hl_abi-0.1.0/LICENSE-MIT), [UPSTREAM-MANIFEST.txt](licenses/hl_abi-0.1.0/UPSTREAM-MANIFEST.txt) |
 | hxn 0.3.18 | Apache-2.0 | [LICENSE](licenses/hxn-0.3.18/LICENSE) |
 | hxn-abi 0.3.18 | Apache-2.0 | [LICENSE](licenses/hxn-abi-0.3.18/LICENSE) |
 | hxn-future 0.3.18 | Apache-2.0 | [LICENSE](licenses/hxn-future-0.3.18/LICENSE) |
